@@ -1,0 +1,15 @@
+Pymon Nickname: "Toromon"
+Race 1, 03/11/2025 01:50PM Opponent: "Kitimon", Lose
+Race 2, 03/11/2025 01:51PM Opponent: "Marimon", Lose
+Race 3, 03/11/2025 01:52PM Opponent: "Gumimon", Lose
+Race 4, 03/11/2025 01:54PM Opponent: "Gumimon", Lose
+Race 5, 03/11/2025 01:54PM Opponent: "Gumimon", Win
+Race 6, 03/11/2025 02:11PM Opponent: "Marimon", Lose
+Total:  W: 1 L: 5 D: 0
+Pymon Nickname: "Gumimon"
+Race 6, 03/11/2025 02:07PM Opponent: "Fugomon", Lose
+Total:  W: 1 L: 5 D: 0
+Race 1, 03/11/2025 01:55PM Opponent: "Pumamon", Lose
+Race 2, 03/11/2025 01:57PM Opponent: "Pumamon", Win
+Race 3, 03/11/2025 01:57PM Opponent: "Marimon", Win
+Total:  W: 2 L: 1 D: 0

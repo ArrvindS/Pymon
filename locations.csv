@@ -1,0 +1,7 @@
+name,description,west,north,east,south
+Playground,an outdoor playground with slide and swing clearly visible.,None,None,None,Forrest
+Beach,a wide open white sanded beach with a brown hill on the side.,None,Forrest,None,Cave
+School,a secondary school for local creatures with 3 two-story buildings.,None,None,None,None
+Forrest,a long winding road deep into the green with large trees on the sides.,Cave,Playground,Graveyard,Beach
+Cave,a dark mysterious cave.,Graveyard,Beach,Forrest,None
+Graveyard,A place where people are put to rest,Forrest,None,Cave,None

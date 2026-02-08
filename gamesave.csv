@@ -1,0 +1,13 @@
+ACTIVE_PYMON,Toromon,white and yellow with a square face,1,5.0,Beach
+ACTIVE_INVENTORY,binocular
+PYMON,Kitimon,,ADOPTABLE,Playground
+PYMON,Sheep,,ADOPTABLE,Forrest
+PYMON,Marimon,,ADOPTABLE,Forrest
+PYMON,Gumimon,,ADOPTABLE,School
+PYMON,Pumamon,,ADOPTABLE,Playground
+PYMON,Chicken,,ADOPTABLE,Beach
+PYMON,Gokumon,,ADOPTABLE,Graveyard
+PYMON,Fugomon,,ADOPTABLE,Playground
+ITEM_AT,Playground,apple,PICKABLE
+ITEM_AT,Playground,tree,NOTPICKABLE
+ITEM_AT,School,pogo,PICKABLE
